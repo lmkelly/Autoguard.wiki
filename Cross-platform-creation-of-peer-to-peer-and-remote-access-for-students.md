@@ -6,5 +6,3 @@ VPNs are becoming more and more prevalent for folks working office jobs from hom
 
 # Description
 Finding or creating a library for a scripting language that can work on all popular operating systems which connects to wireguard/OVPN (or any open-source VPN client). Setting up a backend to receive requests for VPN config (like osticket) and creating a script that can be run on client computer with parameters for all required information. 
-
-****
