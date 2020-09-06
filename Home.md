@@ -1,5 +1,5 @@
 Welcome to my Capstone Wiki, this place is going to be undergoing some changes in the near future!
 
-#  [[Ideas]]
+#  Ideas
 
-Cross-platform creation of peer to peer and remote access for students
+[[Cross-platform creation of peer to peer and remote access for students]]
