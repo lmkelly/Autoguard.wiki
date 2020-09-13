@@ -62,7 +62,7 @@ OSTicket will be used to archive all the requests, this way the Admins can organ
 
 The backbone for OSTicket will be a MySQL database.
 
-#### Authentication/Encryption
+### Authentication/Encryption
 
 I plan on using public/private keypairs to authenticate the transfer of all data between the client and the backend.
 
