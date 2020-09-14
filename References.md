@@ -1,6 +1,6 @@
 | | Citation |
 | -- | -- |
-| [1](references#1) | [B. Lipp, B. Blanchet and K. Bhargavan,  "A Mechanised Cryptographic Proof of the WireGuard Virtual Private Network Protocol," in 2019 IEEE European Symposium on Security and Privacy (EuroS&P), Stockholm, Sweden, 2019 pp. 231-246.](https://doi.ieeecomputersociety.org/10.1109/EuroSP.2019.00026). 
+| [1](references#1) | [B. Lipp, B. Blanchet and K. Bhargavan,  "A Mechanised Cryptographic Proof of the WireGuard Virtual Private Network Protocol," in 2019 IEEE European Symposium on Security and Privacy (EuroS&P), Stockholm, Sweden, 2019 pp. 231-246.](https://doi.ieeecomputersociety.org/10.1109/EuroSP.2019.00026)
 |  | An in-depth look by a third party at the Wireguard protocol |
 | [2](references#2) | [Donenfeld, Jason A., and Kevin Milner. Formal verification of the WireGuard protocol. Technical report, July, 2017.](https://www.wireguard.com/papers/wireguard-formal-verification.pdf).
 | |  A verification of the Wireguard protocol written by the creators. |
