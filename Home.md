@@ -11,3 +11,7 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 [[Cross Platform VPN Config Request]]
 
 [[References]]
+
+# Research
+
+[[WG Powershell]]
