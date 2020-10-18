@@ -12,9 +12,10 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 
 [[References]]
 
-# Research
+# Documentation
 
 [[WG Powershell]]
+[[Installing WG on CentOS 8]]
 
 # Projects
 
