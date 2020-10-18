@@ -13,5 +13,6 @@ Create a script which automates the deployment of usable wireguard configuration
 
    [[WG Powershell]]  
    [[Installing WG on CentOS 8]]  
+   [[Configuring the Client]]
 
 # [[References]]
