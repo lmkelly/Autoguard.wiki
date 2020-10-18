@@ -29,8 +29,8 @@ PersistentKeepalive = 15
 ```bash
 [Peer]
 ## client VPN public key ##
-PublicKey = hM/J1IVUns1F4gWjA11pOPq6uDmlYsSq0o7JWCQ02C4=
+PublicKey = HETBd4ddKSe9nPLtQP0h8nIbI90casQqnZvOajEXyzE=
  
 ## client VPN IP address (note /32 subnet) ##
-AllowedIPs = 192.168.5.2/32
+AllowedIPs = 192.168.10.2/32
 ```
