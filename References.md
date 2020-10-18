@@ -8,3 +8,5 @@
 | | A good overview of the project as a whole. |
 | [4](references#4) | [Wireguard Tools](https://git.zx2c4.com/wireguard-tools/about/src/man/wg.8)
 | | Documents all the wireguard tools commands
+| [5](references#5) | [Setting up wireguard server on CentOS 8](https://www.cyberciti.biz/faq/centos-8-set-up-wireguard-vpn-server/)
+| | Instructions to install wireguard on centOS
