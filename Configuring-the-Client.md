@@ -24,4 +24,13 @@ PersistentKeepalive = 15
 
 ## Add configuration to the /etc/wireguard/wg0.conf
 ```
-[root@Wireguard Srv ]#
+[root@Wireguard-Srv ~]# systemctl stop wg-quick@wg0
+```
+```bash
+[Peer]
+## client VPN public key ##
+PublicKey = hM/J1IVUns1F4gWjA11pOPq6uDmlYsSq0o7JWCQ02C4=
+ 
+## client VPN IP address (note /32 subnet) ##
+AllowedIPs = 192.168.5.2/32
+```
