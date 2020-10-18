@@ -35,15 +35,49 @@ PrivateKey = [Copy key]
 SaveConfig = true
 ```
 
-### Add firewall service for wireguard (or allow whatever UDP port specified in config)
+### Open port on firewall for WG
 ```
-[root@Wireguard-Srv wireguard]# nano /etc/firewalld/services/wireguard.xml
+[root@Wireguard-Srv wireguard]# firewall-cmd --add-port=45376/udp --permanent
+[root@Wireguard-Srv wireguard]# firewall-cmd --permanent --zone=public --add-masquerade
 ```
+
+### Add config to /etc/sysctl.d/99-custom.conf
 ```bash
-<?xml version="1.0" encoding="utf-8"?>
-<service>
-  <short>wireguard</short>
-  <description>WireGuard open UDP port 45376 for client connections</description>
-  <port protocol="udp" port="45376"/>
-</service>
+## Turn on bbr ##
+net.core.default_qdisc = fq
+net.ipv4.tcp_congestion_control = bbr
+ 
+## for IPv4 ##
+net.ipv4.ip_forward = 1
+ 
+## Turn on basic protection/security ##
+net.ipv4.conf.default.rp_filter = 1
+net.ipv4.conf.all.rp_filter = 1
+net.ipv4.tcp_syncookies = 1
+ 
+## for IPv6 - uncomment the following line ##
+#net.ipv6.conf.all.forwarding = 1
 ```
+```
+[root@Wireguard-Srv wireguard]# sysctl -p /etc/sysctl.d/99-custom.conf
+```
+
+### Add wg0 Interface to allow P2P connection
+```
+[root@Wireguard-Srv wireguard]# firewall-cmd --add-interface=wg0 --zone=internal
+[root@Wireguard-Srv wireguard]# firewall-cmd --permanent --zone=internal --add-masquerade
+```
+
+## Enable/start WG Service
+```
+[root@Wireguard-Srv wireguard]# systemctl enable wg-quick@wg0
+[root@Wireguard-Srv wireguard]# systemctl start wg-quick@wg0 
+```
+
+### Make sure everything is good
+```
+[root@Wireguard-Srv wireguard]# sudo systemctl status wg-quick@wg0
+[root@Wireguard-Srv wireguard]# sudo wg
+[root@Wireguard-Srv wireguard]# sudo ip a show wg0
+```
+
