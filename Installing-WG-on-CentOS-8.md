@@ -4,7 +4,8 @@
 [root@Wireguard-Srv ~]# yum install epel-release -y
 [root@Wireguard-Srv ~]# yum config-manager --set-enabled PowerTools
 [root@Wireguard-Srv ~]# yum copr enable jdoss/wireguard
-[root@Wireguard-Srv ~]# yum install -y wireguard-dkms wireguard-tools
+[root@Wireguard-Srv ~]# sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm https://www.elrepo.org/elrepo-release-8.el8.elrepo.noarch.rpm
+[root@Wireguard-Srv ~]# yum install -y wireguard-dkms wireguard-tools kmod-wireguard
 ```
 
 ## Configuration
