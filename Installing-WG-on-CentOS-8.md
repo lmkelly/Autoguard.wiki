@@ -23,7 +23,7 @@
 ```bash
 [Interface]
 ## VPN server private IP address ##
-Address = 10.108.0.2/20
+Address = 192.168.10.1/24
 
 ## VPN server port ##
 ListenPort = 45376
