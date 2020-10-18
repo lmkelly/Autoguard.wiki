@@ -7,4 +7,4 @@
 | [3](references#3) | [Donenfeld, Jason A. WireGuard: Next Generation Kernel Network Tunnel. June, 2020.](https://www.wireguard.com/papers/wireguard.pdf)
 | | A good overview of the project as a whole. |
 | [4](references#4) | [Wireguard Tools](https://git.zx2c4.com/wireguard-tools/about/src/man/wg.8)
-| |
+| | Documents all the wireguard tools commands
