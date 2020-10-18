@@ -26,11 +26,24 @@
 Address = 10.108.0.2/20
 
 ## VPN server port ##
-ListenPort = 31194
+ListenPort = 45376
 
 ## VPN server's private key i.e. /etc/wireguard/privatekey ##
 PrivateKey = [Copy key]
 
 ## Save and update this config file when a new peer (vpn client) added ##
 SaveConfig = true
+```
+
+### Add firewall service for wireguard (or allow whatever UDP port specified in config)
+```
+[root@Wireguard-Srv wireguard]# nano /etc/firewalld/services/wireguard.xml
+```
+```bash
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>wireguard</short>
+  <description>WireGuard open UDP port 45376 for client connections</description>
+  <port protocol="udp" port="45376"/>
+</service>
 ```
