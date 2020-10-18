@@ -15,3 +15,7 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 # Research
 
 [[WG Powershell]]
+
+# Projects
+
+[[Design Project 1]]
