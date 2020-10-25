@@ -10,5 +10,5 @@
 | | Documents all the wireguard tools commands
 | [5](references#5) | [Setting up wireguard server on CentOS 8](https://www.cyberciti.biz/faq/centos-8-set-up-wireguard-vpn-server/)
 | | Instructions to install wireguard on centOS
-| [5](references#5) | [Johnston, Anna M., and Peter S. Gemmell. "Authenticated key exchange provably secure against the man-in-the-middle attack." Journal of cryptology 15.2 (2002): 139-148. ](https://link.springer.com/content/pdf/10.1007/s00145-001-0017-4.pdf)
+| [6](references#5) | [Johnston, Anna M., and Peter S. Gemmell. "Authenticated key exchange provably secure against the man-in-the-middle attack." Journal of cryptology 15.2 (2002): 139-148. ](https://link.springer.com/content/pdf/10.1007/s00145-001-0017-4.pdf)
 | | Authenticated keys prevent MitM attacks
