@@ -23,3 +23,5 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 # Projects
 
 [[Design Project 1]]
+
+[[Design Project 2]]
