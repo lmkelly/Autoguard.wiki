@@ -20,6 +20,8 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 
 [[Configuring the Client]]
 
+[[Setup Passwordless SSH/SCP]]
+
 # Projects
 
 [[Design Project 1]]
