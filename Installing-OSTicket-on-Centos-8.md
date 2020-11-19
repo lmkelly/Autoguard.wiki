@@ -43,7 +43,7 @@ mysql> create database osTicket;
 ## Fix permissions/start apache
 
 ```
-[deployer@Wireguard-Srv deployer]$ sudo chown apache: -R /var/www/html/support
+[deployer@Wireguard-Srv deployer]$ sudo chown deployer:apache -R /var/www/html/support
 [deployer@Wireguard-Srv deployer]$ sudo chmod -R 775 support
 [deployer@Wireguard-Srv deployer]$ sudo systemctl start httpd
 [deployer@Wireguard-Srv deployer]$ sudo systemctl enable httpd
