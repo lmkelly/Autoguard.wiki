@@ -44,8 +44,9 @@ mysql> create database osTicket;
 
 ```
 [deployer@Wireguard-Srv deployer]$ sudo chown apache: -R /var/www/html/support
-[deployer@Wireguard-Srv deployer]$ systemctl start httpd
-[deployer@Wireguard-Srv deployer]$ systemctl enable httpd
+[deployer@Wireguard-Srv deployer]$ sudo chmod -R 775 support
+[deployer@Wireguard-Srv deployer]$ sudo systemctl start httpd
+[deployer@Wireguard-Srv deployer]$ sudo systemctl enable httpd
 ```
 
 Disable SElinux through /etc/selinux/config
