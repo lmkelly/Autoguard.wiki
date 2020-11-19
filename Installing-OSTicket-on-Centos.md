@@ -6,7 +6,7 @@
 * 7zip
 ```
 [deployer@Wireguard-Srv]$ sudo yum install httpd php php-mysqli php-fpm php-cli php-xml php-common php-gd php-mbstring php-json php-pecl-apcu
-php-pear php-devel httpd-devel pcre-devel gcc makemysql mysql-server p7zip -y
+php-pear php-devel php-intl php-pecl-zendopcache httpd-devel pcre-devel gcc makemysql mysql-server p7zip wget -y
 ```
 
 ## Download OSTicket and upload to server
