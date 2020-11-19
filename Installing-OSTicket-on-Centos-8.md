@@ -34,14 +34,10 @@ PS C:\WINDOWS\System32> pscp.exe -i C:\.wg\deployer_key.ppk C:\Users\arest\Deskt
 [deployer@Wireguard-Srv deployer]$ sudo mysql_secure_installation
 ```
 
-### Add new user/create database
+### Create database
 ```
 [deployer@Wireguard-Srv deployer]$ mysql -u root -p
-mysql> CREATE USER 'osticket'@'localhost' IDENTIFIED BY 'password_here';
 mysql> create database osTicket;
-mysql> use osTicket
-mysql> grant all privileges on osTicket to 'osticket'@'localhost';
-mysql> flush privileges
 ```
 
 ## Fix permissions/start apache
