@@ -22,7 +22,7 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 
 [[Setup Passwordless SSH/SCP]]
 
-[[Installing OSTicket on Centos]]
+[[Installing OSTicket on Centos 8]]
 
 # Projects
 
