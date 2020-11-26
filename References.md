@@ -10,5 +10,10 @@
 | | Documents all the wireguard tools commands
 | [5](references#5) | [Setting up wireguard server on CentOS 8](https://www.cyberciti.biz/faq/centos-8-set-up-wireguard-vpn-server/)
 | | Instructions to install wireguard on centOS
-| [6](references#5) | [Johnston, Anna M., and Peter S. Gemmell. "Authenticated key exchange provably secure against the man-in-the-middle attack." Journal of cryptology 15.2 (2002): 139-148. ](https://link.springer.com/content/pdf/10.1007/s00145-001-0017-4.pdf)
+| [6](references#6) | [Johnston, Anna M., and Peter S. Gemmell. "Authenticated key exchange provably secure against the man-in-the-middle attack." Journal of cryptology 15.2 (2002): 139-148. ](https://link.springer.com/content/pdf/10.1007/s00145-001-0017-4.pdf)
 | | Authenticated keys prevent MitM attacks
+| [7](references#7) | [Salter, J. (2020, November 25). WireGuard for Windows 0.3.1 is the release you've been waiting for. Retrieved November 26, 2020
+](https://arstechnica.com/gadgets/2020/11/wireguard-for-windows-0-3-1-is-the-release-youve-been-waiting-for/)
+| | New features of WG 0.3.1 for Windows
+
+
