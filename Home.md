@@ -1,4 +1,4 @@
-Welcome to my Capstone Wiki, this place is going to be undergoing some changes in the near future!
+Welcome to my Capstone Wiki
 
 #  Ideas
 
@@ -29,3 +29,5 @@ Welcome to my Capstone Wiki, this place is going to be undergoing some changes i
 [[Design Project 1]]
 
 [[Design Project 2]]
+
+# Background and Significance
