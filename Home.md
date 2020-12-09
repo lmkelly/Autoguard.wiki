@@ -31,3 +31,5 @@ Welcome to my Capstone Wiki
 [[Design Project 2]]
 
 # Background and Significance
+
+[[Background]]
