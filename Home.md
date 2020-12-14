@@ -34,4 +34,4 @@ Welcome to my Capstone Wiki
 
 [[Background]]
 
-[[Abstract, Problem & Purpose]]
+[[Abstract, Problem and Purpose]]
