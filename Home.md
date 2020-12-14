@@ -33,3 +33,5 @@ Welcome to my Capstone Wiki
 # More information
 
 [[Background]]
+
+[[Abstract, Problem & Purpose]]
