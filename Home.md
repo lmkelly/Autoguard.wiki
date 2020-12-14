@@ -30,6 +30,6 @@ Welcome to my Capstone Wiki
 
 [[Design Project 2]]
 
-# Background and Significance
+# More information
 
 [[Background]]
