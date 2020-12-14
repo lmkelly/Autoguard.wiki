@@ -35,3 +35,5 @@ Welcome to my Capstone Wiki
 [[Background]]
 
 [[Abstract, Problem and Purpose]]
+
+[[Dependencies]]
