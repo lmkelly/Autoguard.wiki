@@ -24,6 +24,8 @@ Welcome to my Capstone Wiki
 
 [[Installing OSTicket on Centos 8]]
 
+[[Configuring Email monitoring on OSTicket]]
+
 # Projects
 
 [[Design Project 1]]
