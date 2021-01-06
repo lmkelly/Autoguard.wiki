@@ -49,6 +49,16 @@ mysql> create database osTicket;
 [deployer@Wireguard-Srv deployer]$ sudo systemctl enable httpd
 ```
 
+## Fix PHP to install imap plugin
+```
+[deployer@Wireguard-Srv deployer]$ sudo dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-8.rpm -y
+[deployer@Wireguard-Srv deployer]$ sudo dnf module list php
+[deployer@Wireguard-Srv deployer]$ sudo dnf module reset php -y
+[deployer@Wireguard-Srv deployer]$ sudo dnf module enable php:remi-7.4 -y
+[deployer@Wireguard-Srv deployer]$ sudo dnf install php -y
+[deployer@Wireguard-Srv deployer]$ sudo dnf install -y php-imap
+```
+
 Disable SElinux through /etc/selinux/config
 
 Reboot the system and go to http://ip/osticket
