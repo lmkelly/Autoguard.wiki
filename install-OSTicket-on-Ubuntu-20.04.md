@@ -62,3 +62,5 @@ sudo systemctl restart apache2
 ```
 
 Navigate to your IP and be greeted by osticket
+
+Note: Use sudo a2ensite osticket.conf every time you restart
