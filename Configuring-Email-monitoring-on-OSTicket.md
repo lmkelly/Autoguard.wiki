@@ -24,3 +24,15 @@ sudo firewall-cmd --reload
 ### Allow access from less secure apps
 
 Manage your google account > Security > Less secure app access (on)
+
+### Enable email fetching through osticket general email settings (plus cronjob)
+
+### Create cronjob
+```
+sudo chmod + /var/www/osTicket/apload/api/cron.php
+sudo crontab -e -u www-data
+```
+* Enter the following at the bottom of the line
+```
+2 * * * * php /var/www/osTicket/upload/api/cron.php /dev/null 2>&1
+```
