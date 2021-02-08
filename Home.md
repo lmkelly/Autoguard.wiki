@@ -39,3 +39,7 @@ Welcome to my Capstone Wiki
 [[Abstract, Problem and Purpose]]
 
 [[Dependencies]]
+
+# Implementation
+
+[[Weekly Reflection]]
