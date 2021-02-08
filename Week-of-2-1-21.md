@@ -1,0 +1,1 @@
+I was able to sort out the email fetching through osticket this week and properly document all the steps involved so it can be replicated if needed.
