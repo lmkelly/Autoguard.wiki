@@ -21,4 +21,21 @@ PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -t nat -A POSTROUTING -o 
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
 ```
 
+## Lock down the files
+```
+chmod 600 /etc/wireguard/privatekey
+chmod 600 /etc/wireguard/wg0.conf
+```
 
+## Enable the interface at startup
+```
+systemctl enable wg-quick@wg0
+```
+## Start the interface 
+```
+wg-quick up wg0
+```
+Check status
+```
+wg show wg0
+```
