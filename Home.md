@@ -16,7 +16,7 @@ Welcome to my Capstone Wiki
 
 [[WG Powershell]]
 
-[[Installing WG on CentOS 8]]
+[[Installing WG]]
 
 [[Configuring the Client]]
 
