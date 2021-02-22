@@ -44,4 +44,4 @@ Welcome to my Capstone Wiki
 
 [[Weekly Reflection]]
 
-[[Spring 1]]
+[[Sprint 1]]
