@@ -1,0 +1,1 @@
+This week I worked on swapping my wireguard server over to the ubuntu server which is hosting OSTicket and creating documentation around setting that up. I was successful in my endeavor, and that's all the work I got done this week. For the next week I'm going to be researching a method by which to allow my config to traverse the backend from the osticket server.
