@@ -26,6 +26,8 @@ Welcome to my Capstone Wiki
 
 [[Configuring Email monitoring on OSTicket]]
 
+[[Installing and Configuring storage-fs plugin on osTicket]]
+
 # Projects
 
 [[Design Project 1]]
