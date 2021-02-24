@@ -12,4 +12,4 @@
 2. Enable the plugin
 3. Settings>System>Attachments storage and settings: Change the store attachments field to the filesystem
 
-It's not confiugred
+It's now configured
