@@ -47,3 +47,5 @@ Welcome to my Capstone Wiki
 [[Weekly Reflection]]
 
 [[Sprint 1]]
+
+[[Sprint 2]]
