@@ -9,3 +9,4 @@ apt-get install inotify-tools
 
 ## Usage
 
+https://linux.die.net/man/1/inotifywait
