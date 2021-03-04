@@ -28,6 +28,8 @@ Welcome to my Capstone Wiki
 
 [[Installing and Configuring storage-fs plugin on osTicket]]
 
+[[inotify]]
+
 # Projects
 
 [[Design Project 1]]
