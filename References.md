@@ -14,5 +14,7 @@
 | | Authenticated keys prevent MitM attacks
 | [7](references#7) | [Salter, J. (2020, November 25). WireGuard for Windows 0.3.1 is the release you've been waiting for. Retrieved November 26, 2020](https://arstechnica.com/gadgets/2020/11/wireguard-for-windows-0-3-1-is-the-release-youve-been-waiting-for/)
 | | New features of WG 0.3.1 for Windows
-
-
+| [8](references#8) | https://tldp.org/LDP/abs/html/comparison-ops.html)
+| | Bash comparison operators
+| [9](references#9) | https://linuxconfig.org/how-to-automatically-execute-shell-script-at-startup-boot-on-systemd-linux)
+| | Create Linux services from scripts
