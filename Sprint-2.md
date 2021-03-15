@@ -9,3 +9,5 @@ Objectives:
 2. Create a backend script or change the existing one to account for the new method of receiving config
 
 [[Sprint 2 Completed Tasks]]
+
+[[Sprint 2 Outcomes]]
