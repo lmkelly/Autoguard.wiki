@@ -1,0 +1,9 @@
+Task 1
+
+I wound up flip-flopping my objectives for this sprint, instead focusing my work on passing config from the osticket server, to the backend's file server so the config could be manually inputted. My first task ended up being the implementation of an osticket plugin that allowed for ticket attachments to be stored in the file system. While the plugin was easy to install, what proved harder was working around the file naming and organization which came with it. When new files came in, it would give them a random hash as a file name and store them in a directory named after the first character in that random string. At first, I spent a week trying to make changes to the plugin itself, but after hours without any luck, I decided to work with what it was giving me and create a second script to deal with the subdirectories.
+
+Task 2
+That made my second task creating another backend script that could pluck those files out of the subdirectories and move them somewhere else for my main backend script to deal with. I utilized a bash utility called inotifywait to watch a directory and when new files appeared to move them into another directory, ideally without the annoying 1 character subdirectories that the osticket plugin had been creating. At first I couldn't get the program to selectively move the attachment files apart from the subdirectories, but I thought it would probably be good enough and saved the next issue of parsing those files with the original script for my next task.
+
+Task 3
+Task 3 involved tweaking the original backend script to monitor a directory and when new files appeared, parse them into the wireguard config file like it was originally intended. I first tried to integrate both my old and new backend scripts together with the inotifywait plugin but quickly realized it was having trouble when config appeared too fast (because it wasn't distinguishing from the 
