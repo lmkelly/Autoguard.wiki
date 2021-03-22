@@ -30,6 +30,8 @@ Welcome to my Capstone Wiki
 
 [[inotify]]
 
+[[Sending emails with bash script]]
+
 # Projects
 
 [[Design Project 1]]
