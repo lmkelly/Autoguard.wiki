@@ -1,0 +1,1 @@
+This week I focused on tweaking my front and back-end scripts to send an email back to the original email address which sends config to the osticket server. I worked until I hit a wall which was the gmail not letting me authenticate through bash. 
