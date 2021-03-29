@@ -1,4 +1,5 @@
 ## [Resource](https://vitux.com/how-to-use-gmail-from-the-ubuntu-terminal-to-send-emails/)
+## [Resource2](https://linuxhint.com/bash_script_send_email/)
 
 * First enable less secure apps on the gmail account to be used (if using gmail)
 
