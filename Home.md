@@ -34,6 +34,8 @@ Welcome to my Capstone Wiki
 
 [[Dependencies]]
 
+[[Depreciated Threads]]
+
 # Implementation
 
 [[Weekly Reflection]]
@@ -42,4 +44,4 @@ Welcome to my Capstone Wiki
 
 [[Sprint 2]]
 
-[[Depreciated Threads]]
+[[Sprint 3]]
