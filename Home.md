@@ -1,17 +1,5 @@
 Welcome to my Capstone Wiki
 
-#  Ideas
-
-[[Cross-platform creation of peer to peer and remote access for students]]
-
-[[White-box Switching]]
-
-# Decomposition
-
-[[Cross Platform VPN Config Request]]
-
-[[References]]
-
 # Documentation
 
 [[WG Powershell]]
@@ -53,3 +41,5 @@ Welcome to my Capstone Wiki
 [[Sprint 1]]
 
 [[Sprint 2]]
+
+[[Depreciated Threads]]
