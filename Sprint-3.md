@@ -6,3 +6,6 @@ Objectives:
 * Tweak front/back end scripts to allow automated email to be sent to the front-end
 
 [[Sprint 3 Completed Tasks]]
+
+[[Sprint 3 Outcomes]]
+
