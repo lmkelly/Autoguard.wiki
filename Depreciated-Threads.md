@@ -7,5 +7,3 @@
 # Decomposition
 
 [[Cross Platform VPN Config Request]]
-
-[[References]]
