@@ -2,6 +2,8 @@ Welcome to my Capstone Wiki
 
 # Documentation
 
+[[References]]
+
 [[WG Powershell]]
 
 [[Installing WG]]
