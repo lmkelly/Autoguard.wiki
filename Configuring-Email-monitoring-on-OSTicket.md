@@ -34,5 +34,5 @@ sudo crontab -e -u www-data
 ```
 * Enter the following at the bottom of the line
 ```
-2 * * * * php /var/www/osTicket/upload/api/cron.php /dev/null 2>&1
+* * * * * php /var/www/osTicket/upload/api/cron.php /dev/null 2>&1
 ```
