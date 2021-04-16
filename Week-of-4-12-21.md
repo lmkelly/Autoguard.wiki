@@ -1,0 +1,1 @@
+Figured out why my cron job wasn't polling often enough this week, aswell as found a way to dump my config into the wireguard config pool through front_end2.ps1. This means the project is pretty much done in essence. Next week I'll be looking into any security features I may have time to implement before the deadline aswell as working on my github landing page.
