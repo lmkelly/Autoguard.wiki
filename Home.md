@@ -10,15 +10,7 @@ Now that this project has reached its end the proof of concept is complete, it w
 
 [[Documentation]]
 
-[[References]]
-
-
-# Projects
-
-[[Design Project 1]]
-
-[[Design Project 2]]
-
+[[Initial Proposal Projects]]
 # More information
 
 [[Background]]
