@@ -8,3 +8,5 @@ Objectives:
 * Make the github landing pages look more clean and organized
 
 [[Sprint 4 Completed Tasks]]
+
+[[Sprint 4 Outcomes]]
