@@ -21,5 +21,4 @@
 ## Implementation
 
    [[Weekly Reflection]]  
-
    [[Project Sprints]]  
