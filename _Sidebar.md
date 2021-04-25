@@ -1,4 +1,4 @@
-### Docs and References
+## Docs and References
 
    [[References]]  
 
@@ -12,7 +12,7 @@
    [[inotify]]  
    [[Sending emails with bash script]]  
 
-### Early project resources
+## Early project resources
 
    [[Initial Proposal Projects]]  
    [[Project Background and Dependencies]]  
