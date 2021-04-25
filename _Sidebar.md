@@ -11,3 +11,15 @@
    [[Installing and Configuring storage-fs plugin on osTicket]]  
    [[inotify]]  
    [[Sending emails with bash script]]  
+
+### Early project resources
+
+   [[Initial Proposal Projects]]  
+   [[Project Background and Dependencies]]  
+   [[Depreciated Threads]]  
+
+## Implementation
+
+   [[Weekly Reflection]]  
+
+   [[Project Sprints]]  
