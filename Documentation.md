@@ -1,3 +1,5 @@
+Documentation pertaining to the project, which unless stated otherwise is relevant only to Ubuntu 20.04
+
 [[WG Powershell]]
 
 [[Installing WG]]
