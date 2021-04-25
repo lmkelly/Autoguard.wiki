@@ -17,13 +17,6 @@ Now that this project has reached its end the proof of concept is complete, it w
 [[Initial Proposal Projects]]
 
 [[Project Background and Dependencies]]
-# More information
-
-[[Background]]
-
-[[Abstract, Problem and Purpose]]
-
-[[Dependencies]]
 
 [[Depreciated Threads]]
 
