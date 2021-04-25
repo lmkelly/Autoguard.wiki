@@ -24,10 +24,4 @@ Now that this project has reached its end the proof of concept is complete, it w
 
 [[Weekly Reflection]]
 
-[[Sprint 1]]
-
-[[Sprint 2]]
-
-[[Sprint 3]]
-
-[[Sprint 4]]
+[[Project Sprints]]
