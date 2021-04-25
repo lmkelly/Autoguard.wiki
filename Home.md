@@ -6,6 +6,8 @@ The objective of this project was to explore ways to automate wireguard in a use
 
 Now that this project has reached its end the proof of concept is complete, it works but is missing crucial authentication features which would be a must-have if implemented in production. If you decide to try implementing this I would start by using an in-house SMTP server and using that to integrate authentication by filtering out emails from different domains on the back end.
 
+# Docs and References
+
 [[References]]
 
 [[Documentation]]
