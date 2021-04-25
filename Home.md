@@ -12,6 +12,8 @@ Now that this project has reached its end the proof of concept is complete, it w
 
 [[Documentation]]
 
+# Early project resources
+
 [[Initial Proposal Projects]]
 
 [[Project Background and Dependencies]]
