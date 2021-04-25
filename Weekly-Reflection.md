@@ -1,3 +1,5 @@
+ Weekly updates of the progress of the projects implementation
+
    [[Week of 2/1/21]]  
    [[Week of 2/8/21]]  
    [[Week of 2/15/21]]  
