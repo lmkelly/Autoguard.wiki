@@ -1,0 +1,1 @@
+The project was finished by the first week of this sprint so I spent the remaining time fixing up my github pages. At this point everything is ready to be presented.
