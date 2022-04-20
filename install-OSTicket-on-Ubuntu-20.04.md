@@ -23,7 +23,7 @@ FLUSH PRIVILEGES;
 ```
 ### Installing apache
 ```
-sudo install apache2
+sudo apt install apache2
 sudo systemctl start apache2
 sudo systemctl enable apache2
 ```
